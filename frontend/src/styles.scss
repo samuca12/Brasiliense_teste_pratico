@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'primeicons/primeicons.css';
+
+:root {
+	color-scheme: light;
+	font-family: 'DM Sans', 'Segoe UI', sans-serif;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	--freitas-pine: #173c35;
+	--freitas-leaf: #c8e487;
+	--freitas-amber: #e9ad45;
+	--freitas-ink: #20352d;
+	--freitas-muted: #687a71;
+	--freitas-canvas: #f2f5f2;
+	--p-primary-color: #315d4c;
+	--p-primary-contrast-color: #fff;
+	--p-primary-hover-color: #244b3b;
+	--p-focus-ring-color: #a9c8b3;
+}
+
+* { box-sizing: border-box; }
+html, body { min-width: 320px; min-height: 100%; margin: 0; }
+body { color: var(--freitas-ink); background: var(--freitas-canvas); font-size: 13px; }
+button, input { font: inherit; }
+::selection { color: #16352c; background: #d7ec9d; }

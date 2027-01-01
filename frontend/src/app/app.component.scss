@@ -1,0 +1,42 @@
+:host { display: block; min-height: 100vh; }
+
+.app-shell { display: flex; min-height: 100vh; background: var(--freitas-canvas); }
+.sidebar { position: relative; z-index: 20; width: 248px; flex: 0 0 248px; display: flex; flex-direction: column; overflow: hidden; padding: 27px 16px 18px; color: #e9f1ed; background-color: var(--freitas-pine); background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px); background-size: 28px 28px; }
+.sidebar-header { position: relative; display: flex; align-items: flex-start; margin: 0 0 48px; }
+.brand { min-width: 0; display: flex; align-items: center; gap: 12px; margin: 0 8px; color: inherit; text-decoration: none; }
+.brand-mark { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; border: 1px solid #e4f5b277; border-radius: 8px; color: #173c35; background: var(--freitas-leaf); font-size: 17px; }
+.brand-copy { min-width: 0; display: grid; gap: 4px; }
+.brand-copy strong { overflow: hidden; font-family: 'Barlow Condensed', sans-serif; font-size: 19px; line-height: 1; font-weight: 700; white-space: nowrap; text-overflow: ellipsis; }
+.brand-copy small { color: #9fb8ae; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+.nav-caption { padding: 0 12px; color: #9db5aa; font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 500; letter-spacing: 1px; }
+.primary-nav { display: grid; gap: 5px; margin-top: 12px; }
+.primary-nav a { position: relative; min-height: 42px; display: flex; align-items: center; gap: 13px; padding: 0 12px; border-radius: 5px; color: #bdcec6; text-decoration: none; font-size: 12px; font-weight: 500; transition: background .16s ease, color .16s ease; }
+.primary-nav a i { width: 17px; flex: 0 0 17px; font-size: 14px; text-align: center; }
+.primary-nav a:hover { background: #ffffff10; color: #fff; }
+.primary-nav a.active { color: #172f28; background: var(--freitas-leaf); font-weight: 700; box-shadow: inset 3px 0 0 var(--freitas-amber); }
+.insights-caption { margin-top: 34px; }
+.main-area { min-width: 0; flex: 1; }
+.topbar { position: relative; height: 70px; display: flex; align-items: center; gap: 14px; padding: 0 38px; border-bottom: 1px solid #e3e9e5; background: #fff; }
+.topbar::before { position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: var(--freitas-amber); content: ''; }
+.breadcrumb { display: flex; align-items: center; gap: 11px; color: #87958e; font-size: 11px; }
+.breadcrumb span { font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+.breadcrumb i { font-size: 10px; }
+.breadcrumb strong { color: #31453d; font-size: 12px; font-weight: 600; }
+.content-area { max-width: 1440px; margin: 0 auto; padding: 37px 38px 56px; }
+
+@media (max-width: 760px) {
+	.sidebar { position: fixed; inset: auto 0 0; z-index: 1001; width: 100%; height: auto; min-height: 58px; flex-direction: row; align-items: stretch; gap: 0; padding: 5px 4px calc(5px + env(safe-area-inset-bottom)); border-top: 1px solid #31534c; box-shadow: 0 -7px 22px #10251f1a; background-image: none; }
+	.sidebar-header, .nav-caption { display: none; }
+	.primary-nav { display: flex; flex: 1; align-items: stretch; justify-content: space-around; gap: 2px; min-width: 0; margin: 0; }
+	.primary-nav a { min-width: 0; min-height: 48px; max-height: 48px; flex: 1; flex-direction: column; justify-content: center; gap: 3px; padding: 3px 2px; border-radius: 5px; font-size: 9px; }
+	.primary-nav a i { width: auto; flex: 0 0 auto; font-size: 14px; }
+	.primary-nav a span { max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+	.primary-nav a.active { color: #173c35; background: var(--freitas-leaf); font-weight: 700; box-shadow: inset 0 3px 0 var(--freitas-amber); }
+	.insights-caption + .primary-nav { flex: 0 0 33.333%; }
+	.main-area { width: 100%; }
+	.topbar { height: 58px; padding: 0 15px; }
+	.breadcrumb { min-width: 0; gap: 8px; }
+	.breadcrumb span { display: none; }
+	.breadcrumb strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+	.content-area { padding: 24px 15px calc(78px + env(safe-area-inset-bottom)); }
+}

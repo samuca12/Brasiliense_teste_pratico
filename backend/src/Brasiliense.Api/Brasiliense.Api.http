@@ -1,0 +1,6 @@
+@Brasiliense.Api_HostAddress = http://localhost:5160
+
+GET {{Brasiliense.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

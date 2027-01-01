@@ -1,0 +1,19 @@
+# Dependencies
+**/node_modules/
+
+# Angular build and cache
+**/.angular/
+**/dist/
+
+# .NET build output
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Local user settings and logs
+*.user
+*.suo
+*.log

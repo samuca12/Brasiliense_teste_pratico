@@ -1,0 +1,75 @@
+.workspace-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 27px; padding-bottom: 22px; border-bottom: 1px solid #dfe7e1; }
+.workspace-mark { width: 54px; height: 54px; flex: 0 0 54px; display: grid; place-items: center; border: 1px solid #d0ddd3; border-left: 3px solid var(--freitas-amber); border-radius: 8px; color: #285346; background: #e6eee5; font-size: 20px; }
+.workspace-title { min-width: 0; flex: 1; }
+.eyebrow { margin-bottom: 4px; color: #a16d25; font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 500; letter-spacing: 1px; }
+h1 { margin: 0; color: #1d382e; font-family: 'Barlow Condensed', 'DM Sans', sans-serif; font-size: 36px; line-height: .98; font-weight: 700; }
+.workspace-title p { margin: 7px 0 0; color: #687a71; font-size: 12px; }
+.workspace-section { margin-bottom: 25px; overflow: hidden; border: 1px solid #dce5de; border-top: 2px solid #bccfc1; border-radius: 7px; background: #fff; box-shadow: 0 7px 24px #1a33290a; }
+.section-heading { min-height: 67px; display: flex; align-items: center; gap: 12px; padding: 11px 16px; border-bottom: 1px solid #e3ebe5; background: #fbfcfa; }
+.section-number { width: 29px; height: 29px; flex: 0 0 29px; display: grid; place-items: center; border: 1px solid #d6e0d7; border-radius: 5px; color: #9a6d2d; background: #f8f2e7; font-family: 'IBM Plex Mono', monospace; font-size: 10px; }
+.section-heading h2 { margin: 0; color: #244238; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; line-height: 1; font-weight: 600; }
+.section-heading p { margin: 4px 0 0; color: #76847d; font-size: 11px; }
+.section-heading > div:nth-child(2) { min-width: 0; flex: 1; }
+.section-heading strong { color: #37594a; font-weight: 700; }
+.detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, .82fr); align-items: start; gap: 18px; }
+.detail-grid > .detail-section:only-child { grid-column: 1 / -1; }
+.detail-section { margin: 0; }
+.payments-section { margin: 0; }
+.action-column { width: 90px; text-align: right !important; }
+.selectable-row { cursor: pointer; }
+.selectable-row:focus-visible { outline: 2px solid #d59d48; outline-offset: -2px; }
+.selected-row > td { background: #f0f5e9 !important; }
+.selected-row > td:first-child { box-shadow: inset 3px 0 #d9a543; }
+.building-name { color: #243f34; font-weight: 600; }
+.key-cell { color: #637a6d; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-variant-numeric: tabular-nums; }
+.money-cell { color: #285346; font-weight: 600; font-variant-numeric: tabular-nums; }
+.row-actions { white-space: nowrap; text-align: right; }
+.empty-state { min-height: 82px; display: grid; place-items: center; color: #7d8b83; font-size: 12px; }
+.record-form { display: grid; gap: 15px; padding-top: 5px; }
+.form-field { display: grid; gap: 7px; color: #506159; font-size: 11px; font-weight: 600; }
+:host ::ng-deep .form-field .p-inputtext { width: 100%; min-height: 39px; border-color: #dce5df; border-radius: 5px; font-size: 13px; }
+:host ::ng-deep .workspace-table .p-datatable-thead > tr > th { padding: 11px 15px; border-color: #e5ece6; color: #65796d; background: #f0f4ef; font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 500; letter-spacing: .7px; }
+:host ::ng-deep .workspace-table .p-datatable-tbody > tr > td { padding: 11px 15px; border-color: #edf1ed; color: #344a40; font-size: 12px; }
+:host ::ng-deep .workspace-table .p-datatable-tbody > tr:hover > td { background: #f7f9f5; }
+:host ::ng-deep .workspace-table .p-datatable-tbody > tr.selected-row:hover > td { background: #f0f5e9 !important; }
+:host ::ng-deep .p-dialog .p-dialog-title { color: #213b32; font-family: 'Barlow Condensed', sans-serif; font-size: 23px; font-weight: 600; }
+.parent-context { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-left: 3px solid var(--freitas-amber); color: #315d4c; background: #f0f5e9; font-size: 12px; font-weight: 600; }
+.form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 7px; padding-top: 15px; border-top: 1px solid #e6ece8; }
+.payments-dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.payments-dialog-heading > span { color: #37594a; font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 600; }
+:host ::ng-deep .payments-dialog-heading .p-button { min-height: 36px; }
+
+@media (max-width: 1180px) {
+  .detail-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  :host ::ng-deep .workspace-table { width: 100%; }
+  :host ::ng-deep .buildings-table .p-datatable-thead th:nth-child(3),
+  :host ::ng-deep .buildings-table .p-datatable-tbody td:nth-child(3),
+  :host ::ng-deep .buildings-table .p-datatable-thead th:nth-child(4),
+  :host ::ng-deep .buildings-table .p-datatable-tbody td:nth-child(4) { display: none; }
+  :host ::ng-deep .apartments-table .p-datatable-thead th:nth-child(3),
+  :host ::ng-deep .apartments-table .p-datatable-tbody td:nth-child(3),
+  :host ::ng-deep .apartments-table .p-datatable-thead th:nth-child(4),
+  :host ::ng-deep .apartments-table .p-datatable-tbody td:nth-child(4) { display: none; }
+  :host ::ng-deep .workspace-table .p-datatable-thead > tr > th,
+  :host ::ng-deep .workspace-table .p-datatable-tbody > tr > td { padding: 9px 8px; }
+  :host ::ng-deep .workspace-table .p-datatable-thead > tr > th { font-size: 8px; }
+  :host ::ng-deep .workspace-table .p-datatable-tbody > tr > td { font-size: 11px; }
+  :host ::ng-deep .row-actions { white-space: nowrap; }
+  .payments-dialog-heading { align-items: flex-start; }
+  :host ::ng-deep .payments-dialog-heading .p-button { padding: 0 9px; }
+  .workspace-heading { align-items: flex-start; flex-wrap: wrap; gap: 12px; }
+  .workspace-mark { width: 44px; height: 44px; flex-basis: 44px; font-size: 17px; }
+  .workspace-title { flex-basis: calc(100% - 60px); }
+  .workspace-heading > p-button { margin-left: 56px; }
+  h1 { font-size: 31px; }
+  .detail-grid { grid-template-columns: minmax(0, 1fr); }
+  .detail-section { margin: 0; }
+  .payments-section { margin: 0; }
+  .section-heading { padding: 10px; gap: 8px; }
+  .section-heading h2 { font-size: 20px; }
+  .section-heading p { line-height: 1.4; }
+  .section-heading p-button { flex: 0 0 auto; }
+}
